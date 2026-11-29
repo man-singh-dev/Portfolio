@@ -541,7 +541,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 9919,
+        "repoStars": 9926,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -562,7 +562,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 9919,
+        "repoStars": 9926,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -584,7 +584,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12356,
+        "repoStars": 12366,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -624,27 +624,15 @@
       }
     ],
     "contributions": {
-      "total": 198,
-      "commits": 144,
+      "total": 199,
+      "commits": 145,
       "pullRequests": 11,
       "reviews": 0,
       "issues": 3,
       "privateContributions": 14,
-      "start": "2025-11-28",
-      "end": "2026-11-28",
+      "start": "2025-11-30",
+      "end": "2026-11-29",
       "weeks": [
-        [
-          [
-            "2025-11-28",
-            0,
-            5
-          ],
-          [
-            "2025-11-29",
-            0,
-            6
-          ]
-        ],
         [
           [
             "2025-11-30",
@@ -2565,8 +2553,15 @@
           ],
           [
             "2026-11-28",
-            0,
+            1,
             6
+          ]
+        ],
+        [
+          [
+            "2026-11-29",
+            0,
+            0
           ]
         ]
       ]
@@ -2575,18 +2570,18 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 157949,
+    "ranking": 155121,
     "solved": {
-      "all": 584,
-      "easy": 117,
-      "medium": 375,
-      "hard": 92
+      "all": 589,
+      "easy": 120,
+      "medium": 376,
+      "hard": 93
     },
     "totals": {
-      "all": 4124,
-      "easy": 978,
-      "medium": 2152,
-      "hard": 994
+      "all": 4128,
+      "easy": 979,
+      "medium": 2154,
+      "hard": 995
     },
     "badges": [
       {
@@ -2827,5 +2822,5 @@
       }
     ]
   },
-  "generatedAt": "2026-11-28T11:42:56.960Z"
+  "generatedAt": "2026-11-29T11:55:00.834Z"
 }
