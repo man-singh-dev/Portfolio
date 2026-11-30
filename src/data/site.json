@@ -541,7 +541,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 9926,
+        "repoStars": 9939,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -562,7 +562,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 9926,
+        "repoStars": 9939,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -584,7 +584,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12366,
+        "repoStars": 12378,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -631,7 +631,7 @@
       "issues": 3,
       "privateContributions": 14,
       "start": "2025-11-30",
-      "end": "2026-11-29",
+      "end": "2026-11-30",
       "weeks": [
         [
           [
@@ -2562,6 +2562,11 @@
             "2026-11-29",
             0,
             0
+          ],
+          [
+            "2026-11-30",
+            0,
+            1
           ]
         ]
       ]
@@ -2570,7 +2575,7 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 155121,
+    "ranking": 155194,
     "solved": {
       "all": 589,
       "easy": 120,
@@ -2822,5 +2827,5 @@
       }
     ]
   },
-  "generatedAt": "2026-11-29T11:55:00.834Z"
+  "generatedAt": "2026-11-30T13:36:53.074Z"
 }
