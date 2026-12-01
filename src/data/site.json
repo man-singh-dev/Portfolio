@@ -7,13 +7,18 @@
         "description": "A high-throughput camera heartbeat and event ingestion service, written in Go.",
         "url": "https://github.com/man-singh-dev/Vigil",
         "homepage": "",
-        "language": null,
-        "languageColor": null,
-        "languages": [],
+        "language": "Go",
+        "languageColor": "#00ADD8",
+        "languages": [
+          {
+            "name": "Go",
+            "size": 3957
+          }
+        ],
         "stars": 0,
         "forks": 0,
         "topics": [],
-        "updatedAt": "2026-11-26T13:24:59Z",
+        "updatedAt": "2026-12-01T16:15:25Z",
         "createdAt": "2026-11-26T13:24:57Z"
       },
       {
@@ -541,7 +546,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 9939,
+        "repoStars": 9947,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -562,7 +567,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 9939,
+        "repoStars": 9947,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -584,7 +589,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12378,
+        "repoStars": 12391,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -624,21 +629,16 @@
       }
     ],
     "contributions": {
-      "total": 199,
-      "commits": 145,
+      "total": 201,
+      "commits": 147,
       "pullRequests": 11,
       "reviews": 0,
       "issues": 3,
       "privateContributions": 14,
-      "start": "2025-11-30",
-      "end": "2026-11-30",
+      "start": "2025-12-01",
+      "end": "2026-12-01",
       "weeks": [
         [
-          [
-            "2025-11-30",
-            0,
-            0
-          ],
           [
             "2025-12-01",
             0,
@@ -2567,6 +2567,11 @@
             "2026-11-30",
             0,
             1
+          ],
+          [
+            "2026-12-01",
+            2,
+            2
           ]
         ]
       ]
@@ -2575,18 +2580,18 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 155194,
+    "ranking": 155257,
     "solved": {
-      "all": 589,
+      "all": 590,
       "easy": 120,
-      "medium": 376,
+      "medium": 377,
       "hard": 93
     },
     "totals": {
-      "all": 4128,
-      "easy": 979,
-      "medium": 2154,
-      "hard": 995
+      "all": 4129,
+      "easy": 978,
+      "medium": 2155,
+      "hard": 996
     },
     "badges": [
       {
@@ -2827,5 +2832,5 @@
       }
     ]
   },
-  "generatedAt": "2026-11-30T13:36:53.074Z"
+  "generatedAt": "2026-12-01T21:00:41.504Z"
 }

@@ -7,11 +7,22 @@
     "isFork": false,
     "stargazerCount": 0,
     "forkCount": 0,
-    "updatedAt": "2026-11-26T13:24:59Z",
+    "updatedAt": "2026-12-01T16:15:25Z",
     "createdAt": "2026-11-26T13:24:57Z",
-    "primaryLanguage": null,
+    "primaryLanguage": {
+      "name": "Go",
+      "color": "#00ADD8"
+    },
     "languages": {
-      "edges": []
+      "edges": [
+        {
+          "size": 3957,
+          "node": {
+            "name": "Go",
+            "color": "#00ADD8"
+          }
+        }
+      ]
     },
     "repositoryTopics": {
       "nodes": []
