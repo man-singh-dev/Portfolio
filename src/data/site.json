@@ -546,7 +546,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 9957,
+        "repoStars": 9966,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -567,7 +567,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 9957,
+        "repoStars": 9966,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -589,7 +589,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12401,
+        "repoStars": 12412,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -635,15 +635,10 @@
       "reviews": 0,
       "issues": 3,
       "privateContributions": 14,
-      "start": "2025-12-03",
-      "end": "2026-12-03",
+      "start": "2025-12-04",
+      "end": "2026-12-04",
       "weeks": [
         [
-          [
-            "2025-12-03",
-            0,
-            3
-          ],
           [
             "2025-12-04",
             0,
@@ -2572,6 +2567,11 @@
             "2026-12-03",
             0,
             4
+          ],
+          [
+            "2026-12-04",
+            0,
+            5
           ]
         ]
       ]
@@ -2580,7 +2580,7 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 154797,
+    "ranking": 154863,
     "solved": {
       "all": 590,
       "easy": 120,
@@ -2614,7 +2614,7 @@
     "contest": {
       "rating": 1902,
       "attended": 18,
-      "globalRanking": 40628,
+      "globalRanking": 40683,
       "topPercentage": 4.67,
       "badge": "Knight"
     },
@@ -2832,5 +2832,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-03T02:12:45.073Z"
+  "generatedAt": "2026-12-04T04:15:30.319Z"
 }
