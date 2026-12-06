@@ -3,21 +3,21 @@
     "matchedUser": {
       "username": "Mansingh876",
       "profile": {
-        "ranking": 152698
+        "ranking": 151062
       },
       "submitStatsGlobal": {
         "acSubmissionNum": [
           {
             "difficulty": "All",
-            "count": 594
+            "count": 597
           },
           {
             "difficulty": "Easy",
-            "count": 120
+            "count": 121
           },
           {
             "difficulty": "Medium",
-            "count": 381
+            "count": 383
           },
           {
             "difficulty": "Hard",
@@ -55,19 +55,19 @@
     "allQuestionsCount": [
       {
         "difficulty": "All",
-        "count": 4129
+        "count": 4137
       },
       {
         "difficulty": "Easy",
-        "count": 978
+        "count": 979
       },
       {
         "difficulty": "Medium",
-        "count": 2155
+        "count": 2160
       },
       {
         "difficulty": "Hard",
-        "count": 996
+        "count": 998
       }
     ],
     "userContestRanking": {

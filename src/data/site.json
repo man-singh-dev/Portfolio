@@ -546,7 +546,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 9976,
+        "repoStars": 9987,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -567,7 +567,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 9976,
+        "repoStars": 9987,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -589,7 +589,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12426,
+        "repoStars": 12427,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -629,27 +629,15 @@
       }
     ],
     "contributions": {
-      "total": 201,
-      "commits": 147,
+      "total": 204,
+      "commits": 150,
       "pullRequests": 11,
       "reviews": 0,
       "issues": 3,
       "privateContributions": 14,
-      "start": "2025-12-05",
-      "end": "2026-12-05",
+      "start": "2025-12-07",
+      "end": "2026-12-06",
       "weeks": [
-        [
-          [
-            "2025-12-05",
-            0,
-            5
-          ],
-          [
-            "2025-12-06",
-            0,
-            6
-          ]
-        ],
         [
           [
             "2025-12-07",
@@ -2570,8 +2558,15 @@
           ],
           [
             "2026-12-05",
-            0,
+            2,
             6
+          ]
+        ],
+        [
+          [
+            "2026-12-06",
+            1,
+            0
           ]
         ]
       ]
@@ -2580,18 +2575,18 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 152698,
+    "ranking": 151062,
     "solved": {
-      "all": 594,
-      "easy": 120,
-      "medium": 381,
+      "all": 597,
+      "easy": 121,
+      "medium": 383,
       "hard": 93
     },
     "totals": {
-      "all": 4129,
-      "easy": 978,
-      "medium": 2155,
-      "hard": 996
+      "all": 4137,
+      "easy": 979,
+      "medium": 2160,
+      "hard": 998
     },
     "badges": [
       {
@@ -2713,7 +2708,7 @@
     "maxRating": 1291,
     "rank": "newbie",
     "maxRank": "pupil",
-    "solved": 233,
+    "solved": 235,
     "contests": 19,
     "history": [
       {
@@ -2832,5 +2827,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-05T11:55:12.697Z"
+  "generatedAt": "2026-12-06T11:52:26.766Z"
 }
