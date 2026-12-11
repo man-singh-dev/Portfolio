@@ -3,13 +3,13 @@
     "matchedUser": {
       "username": "Mansingh876",
       "profile": {
-        "ranking": 146185
+        "ranking": 144119
       },
       "submitStatsGlobal": {
         "acSubmissionNum": [
           {
             "difficulty": "All",
-            "count": 608
+            "count": 610
           },
           {
             "difficulty": "Easy",
@@ -17,7 +17,7 @@
           },
           {
             "difficulty": "Medium",
-            "count": 394
+            "count": 396
           },
           {
             "difficulty": "Hard",
@@ -73,9 +73,9 @@
     "userContestRanking": {
       "attendedContestsCount": 18,
       "rating": 1902.175,
-      "globalRanking": 40683,
-      "topPercentage": 4.67,
-      "totalParticipants": 894850,
+      "globalRanking": 40783,
+      "topPercentage": 4.68,
+      "totalParticipants": 895773,
       "badge": {
         "name": "Knight"
       }
