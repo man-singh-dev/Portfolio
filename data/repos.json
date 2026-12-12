@@ -16,10 +16,17 @@
     "languages": {
       "edges": [
         {
-          "size": 56204,
+          "size": 70940,
           "node": {
             "name": "Go",
             "color": "#00ADD8"
+          }
+        },
+        {
+          "size": 426,
+          "node": {
+            "name": "PowerShell",
+            "color": "#012456"
           }
         }
       ]
