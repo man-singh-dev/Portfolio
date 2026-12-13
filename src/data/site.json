@@ -550,7 +550,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10040,
+        "repoStars": 10045,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -571,7 +571,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10040,
+        "repoStars": 10045,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -593,7 +593,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12486,
+        "repoStars": 12496,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -633,27 +633,15 @@
       }
     ],
     "contributions": {
-      "total": 232,
-      "commits": 178,
+      "total": 233,
+      "commits": 179,
       "pullRequests": 11,
       "reviews": 0,
       "issues": 3,
       "privateContributions": 14,
-      "start": "2025-12-12",
-      "end": "2026-12-12",
+      "start": "2025-12-14",
+      "end": "2026-12-13",
       "weeks": [
-        [
-          [
-            "2025-12-12",
-            0,
-            5
-          ],
-          [
-            "2025-12-13",
-            0,
-            6
-          ]
-        ],
         [
           [
             "2025-12-14",
@@ -2577,6 +2565,13 @@
             8,
             6
           ]
+        ],
+        [
+          [
+            "2026-12-13",
+            1,
+            0
+          ]
         ]
       ]
     }
@@ -2584,23 +2579,27 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 141942,
+    "ranking": 141517,
     "solved": {
-      "all": 614,
+      "all": 619,
       "easy": 121,
-      "medium": 400,
-      "hard": 93
+      "medium": 404,
+      "hard": 94
     },
     "totals": {
-      "all": 4138,
-      "easy": 979,
-      "medium": 2160,
-      "hard": 999
+      "all": 4142,
+      "easy": 980,
+      "medium": 2162,
+      "hard": 1000
     },
     "badges": [
       {
         "name": "Knight",
         "date": "2026-05-06"
+      },
+      {
+        "name": "Annual Badge 2026",
+        "date": "2026-12-13"
       },
       {
         "name": "200 Days Badge 2026",
@@ -2717,7 +2716,7 @@
     "maxRating": 1291,
     "rank": "newbie",
     "maxRank": "pupil",
-    "solved": 240,
+    "solved": 243,
     "contests": 19,
     "history": [
       {
@@ -2836,5 +2835,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-12T18:08:52.368Z"
+  "generatedAt": "2026-12-13T17:38:06.207Z"
 }

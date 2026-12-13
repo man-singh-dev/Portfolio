@@ -3,13 +3,13 @@
     "matchedUser": {
       "username": "Mansingh876",
       "profile": {
-        "ranking": 141942
+        "ranking": 141517
       },
       "submitStatsGlobal": {
         "acSubmissionNum": [
           {
             "difficulty": "All",
-            "count": 614
+            "count": 619
           },
           {
             "difficulty": "Easy",
@@ -17,11 +17,11 @@
           },
           {
             "difficulty": "Medium",
-            "count": 400
+            "count": 404
           },
           {
             "difficulty": "Hard",
-            "count": 93
+            "count": 94
           }
         ]
       },
@@ -31,6 +31,12 @@
           "displayName": "Knight",
           "icon": "/static/images/badges/knight.png",
           "creationDate": "2026-05-06"
+        },
+        {
+          "name": "Annual Badge",
+          "displayName": "Annual Badge 2026",
+          "icon": "https://assets.leetcode.com/static_assets/others/2026_1080_1080.png",
+          "creationDate": "2026-12-13"
         },
         {
           "name": "Annual Badge",
@@ -55,19 +61,19 @@
     "allQuestionsCount": [
       {
         "difficulty": "All",
-        "count": 4138
+        "count": 4142
       },
       {
         "difficulty": "Easy",
-        "count": 979
+        "count": 980
       },
       {
         "difficulty": "Medium",
-        "count": 2160
+        "count": 2162
       },
       {
         "difficulty": "Hard",
-        "count": 999
+        "count": 1000
       }
     ],
     "userContestRanking": {
