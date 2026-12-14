@@ -12,7 +12,7 @@
         "languages": [
           {
             "name": "Go",
-            "size": 70940
+            "size": 79916
           },
           {
             "name": "PowerShell",
@@ -550,7 +550,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10045,
+        "repoStars": 10057,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -571,7 +571,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10045,
+        "repoStars": 10057,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -593,7 +593,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12496,
+        "repoStars": 12505,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -633,14 +633,14 @@
       }
     ],
     "contributions": {
-      "total": 233,
-      "commits": 179,
+      "total": 235,
+      "commits": 181,
       "pullRequests": 11,
       "reviews": 0,
       "issues": 3,
       "privateContributions": 14,
       "start": "2025-12-14",
-      "end": "2026-12-13",
+      "end": "2026-12-14",
       "weeks": [
         [
           [
@@ -2569,8 +2569,13 @@
         [
           [
             "2026-12-13",
-            1,
+            2,
             0
+          ],
+          [
+            "2026-12-14",
+            1,
+            1
           ]
         ]
       ]
@@ -2579,12 +2584,12 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 141517,
+    "ranking": 139440,
     "solved": {
-      "all": 619,
+      "all": 620,
       "easy": 121,
       "medium": 404,
-      "hard": 94
+      "hard": 95
     },
     "totals": {
       "all": 4142,
@@ -2835,5 +2840,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-13T17:38:06.207Z"
+  "generatedAt": "2026-12-14T19:10:41.147Z"
 }
