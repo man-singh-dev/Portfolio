@@ -12,7 +12,7 @@
         "languages": [
           {
             "name": "Go",
-            "size": 79916
+            "size": 91765
           },
           {
             "name": "PowerShell",
@@ -550,7 +550,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10057,
+        "repoStars": 10073,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -571,7 +571,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10057,
+        "repoStars": 10073,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -593,7 +593,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12505,
+        "repoStars": 12517,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -633,21 +633,16 @@
       }
     ],
     "contributions": {
-      "total": 235,
-      "commits": 181,
+      "total": 236,
+      "commits": 182,
       "pullRequests": 11,
       "reviews": 0,
       "issues": 3,
       "privateContributions": 14,
-      "start": "2025-12-14",
-      "end": "2026-12-14",
+      "start": "2025-12-15",
+      "end": "2026-12-15",
       "weeks": [
         [
-          [
-            "2025-12-14",
-            0,
-            0
-          ],
           [
             "2025-12-15",
             0,
@@ -2576,6 +2571,11 @@
             "2026-12-14",
             1,
             1
+          ],
+          [
+            "2026-12-15",
+            1,
+            2
           ]
         ]
       ]
@@ -2584,18 +2584,18 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 139440,
+    "ranking": 136815,
     "solved": {
-      "all": 620,
+      "all": 624,
       "easy": 121,
-      "medium": 404,
-      "hard": 95
+      "medium": 407,
+      "hard": 96
     },
     "totals": {
-      "all": 4142,
+      "all": 4143,
       "easy": 980,
       "medium": 2162,
-      "hard": 1000
+      "hard": 1001
     },
     "badges": [
       {
@@ -2840,5 +2840,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-14T19:10:41.147Z"
+  "generatedAt": "2026-12-15T23:02:13.122Z"
 }
