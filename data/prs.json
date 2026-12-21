@@ -1,5 +1,31 @@
 [
   {
+    "title": "Redesign frontend with winter theme, Santa and animations",
+    "url": "https://github.com/Tanu15-coder/Be-a-Santa/pull/5",
+    "number": 5,
+    "state": "MERGED",
+    "createdAt": "2026-12-20T14:33:31Z",
+    "closedAt": "2026-12-20T14:42:51Z",
+    "mergedAt": "2026-12-20T14:42:51Z",
+    "additions": 3776,
+    "deletions": 1213,
+    "changedFiles": 58,
+    "isDraft": false,
+    "labels": {
+      "nodes": []
+    },
+    "repository": {
+      "nameWithOwner": "Tanu15-coder/Be-a-Santa",
+      "isPrivate": false,
+      "stargazerCount": 0,
+      "url": "https://github.com/Tanu15-coder/Be-a-Santa",
+      "owner": {
+        "login": "Tanu15-coder",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/209772936?u=bc38901093e570b156a5cc77e2964cd205c66cc3&v=4"
+      }
+    }
+  },
+  {
     "title": "   [UI] Design validator: accept commands in all states, per-request reply addresses (part of #23407)",
     "url": "https://github.com/meshery/meshery/pull/23431",
     "number": 23431,
@@ -21,7 +47,7 @@
     "repository": {
       "nameWithOwner": "meshery/meshery",
       "isPrivate": false,
-      "stargazerCount": 12569,
+      "stargazerCount": 12605,
       "url": "https://github.com/meshery/meshery",
       "owner": {
         "login": "meshery",
@@ -54,7 +80,7 @@
     "repository": {
       "nameWithOwner": "usekaneo/kaneo",
       "isPrivate": false,
-      "stargazerCount": 10117,
+      "stargazerCount": 10132,
       "url": "https://github.com/usekaneo/kaneo",
       "owner": {
         "login": "usekaneo",
@@ -84,7 +110,7 @@
     "repository": {
       "nameWithOwner": "usekaneo/kaneo",
       "isPrivate": false,
-      "stargazerCount": 10117,
+      "stargazerCount": 10132,
       "url": "https://github.com/usekaneo/kaneo",
       "owner": {
         "login": "usekaneo",

@@ -3,13 +3,13 @@
     "matchedUser": {
       "username": "Mansingh876",
       "profile": {
-        "ranking": 135508
+        "ranking": 133605
       },
       "submitStatsGlobal": {
         "acSubmissionNum": [
           {
             "difficulty": "All",
-            "count": 628
+            "count": 631
           },
           {
             "difficulty": "Easy",
@@ -17,11 +17,11 @@
           },
           {
             "difficulty": "Medium",
-            "count": 410
+            "count": 412
           },
           {
             "difficulty": "Hard",
-            "count": 97
+            "count": 98
           }
         ]
       },
