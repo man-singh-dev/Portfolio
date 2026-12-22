@@ -3,6 +3,20 @@
     "login": "man-singh-dev",
     "repos": [
       {
+        "name": "kunji",
+        "description": "A secrets manager built with Spring Boot and PostgreSQL. Gives apps the right key, for a limited time, and records every use. AES-256-GCM encryption, deny-by-default access rules and a tamper-evident audit log.  Topics: secrets-manager spring-boot java postgresql security encryption aes-gcm access-control audit-log backend",
+        "url": "https://github.com/man-singh-dev/kunji",
+        "homepage": "",
+        "language": null,
+        "languageColor": null,
+        "languages": [],
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "updatedAt": "2026-12-22T09:07:02Z",
+        "createdAt": "2026-12-22T09:07:00Z"
+      },
+      {
         "name": "Vigil",
         "description": "A high-throughput camera heartbeat and event ingestion service, written in Go.",
         "url": "https://github.com/man-singh-dev/Vigil",
@@ -12,7 +26,7 @@
         "languages": [
           {
             "name": "Go",
-            "size": 115751
+            "size": 136622
           },
           {
             "name": "PowerShell",
@@ -550,7 +564,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10132,
+        "repoStars": 10142,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -571,7 +585,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10132,
+        "repoStars": 10142,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -593,7 +607,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12605,
+        "repoStars": 12627,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -652,21 +666,16 @@
       }
     ],
     "contributions": {
-      "total": 243,
-      "commits": 189,
+      "total": 253,
+      "commits": 195,
       "pullRequests": 12,
       "reviews": 0,
       "issues": 3,
       "privateContributions": 14,
-      "start": "2025-12-21",
-      "end": "2026-12-21",
+      "start": "2025-12-22",
+      "end": "2026-12-22",
       "weeks": [
         [
-          [
-            "2025-12-21",
-            0,
-            0
-          ],
           [
             "2025-12-22",
             0,
@@ -2593,8 +2602,13 @@
           ],
           [
             "2026-12-21",
-            0,
+            6,
             1
+          ],
+          [
+            "2026-12-22",
+            4,
+            2
           ]
         ]
       ]
@@ -2605,16 +2619,16 @@
     "url": "https://leetcode.com/u/Mansingh876/",
     "ranking": 133605,
     "solved": {
-      "all": 631,
-      "easy": 121,
-      "medium": 412,
+      "all": 636,
+      "easy": 122,
+      "medium": 416,
       "hard": 98
     },
     "totals": {
-      "all": 4151,
+      "all": 4152,
       "easy": 982,
       "medium": 2166,
-      "hard": 1003
+      "hard": 1004
     },
     "badges": [
       {
@@ -2859,5 +2873,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-21T10:31:44.038Z"
+  "generatedAt": "2026-12-22T10:10:44.684Z"
 }

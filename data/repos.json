@@ -1,5 +1,243 @@
 [
   {
+    "name": "kunji",
+    "description": "A secrets manager built with Spring Boot and PostgreSQL. Gives apps the right key, for a limited time, and records every use. AES-256-GCM encryption, deny-by-default access rules and a tamper-evident audit log.  Topics: secrets-manager spring-boot java postgresql security encryption aes-gcm access-control audit-log backend",
+    "url": "https://github.com/man-singh-dev/kunji",
+    "homepageUrl": null,
+    "isFork": false,
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "updatedAt": "2026-12-22T09:07:02Z",
+    "createdAt": "2026-12-22T09:07:00Z",
+    "primaryLanguage": null,
+    "languages": {
+      "edges": []
+    },
+    "repositoryTopics": {
+      "nodes": []
+    }
+  },
+  {
+    "name": "musicblocks",
+    "description": "Music Blocks -- A musical microworld",
+    "url": "https://github.com/man-singh-dev/musicblocks",
+    "homepageUrl": "https://musicblocks.sugarlabs.org/",
+    "isFork": true,
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "updatedAt": "2026-12-22T08:07:04Z",
+    "createdAt": "2026-12-22T08:07:03Z",
+    "primaryLanguage": {
+      "name": "JavaScript",
+      "color": "#f1e05a"
+    },
+    "languages": {
+      "edges": [
+        {
+          "size": 22141525,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        },
+        {
+          "size": 1119283,
+          "node": {
+            "name": "HTML",
+            "color": "#e34c26"
+          }
+        },
+        {
+          "size": 457455,
+          "node": {
+            "name": "CSS",
+            "color": "#663399"
+          }
+        },
+        {
+          "size": 16809,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        },
+        {
+          "size": 6334,
+          "node": {
+            "name": "Sass",
+            "color": "#a53b70"
+          }
+        },
+        {
+          "size": 64,
+          "node": {
+            "name": "Less",
+            "color": "#1d365d"
+          }
+        }
+      ]
+    },
+    "repositoryTopics": {
+      "nodes": []
+    }
+  },
+  {
+    "name": "kind",
+    "description": "Kubernetes IN Docker - local clusters for testing Kubernetes",
+    "url": "https://github.com/man-singh-dev/kind",
+    "homepageUrl": "https://kind.sigs.k8s.io/",
+    "isFork": true,
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "updatedAt": "2026-12-22T08:05:03Z",
+    "createdAt": "2026-12-22T08:05:02Z",
+    "primaryLanguage": {
+      "name": "Go",
+      "color": "#00ADD8"
+    },
+    "languages": {
+      "edges": [
+        {
+          "size": 757391,
+          "node": {
+            "name": "Go",
+            "color": "#00ADD8"
+          }
+        },
+        {
+          "size": 99424,
+          "node": {
+            "name": "Shell",
+            "color": "#89e051"
+          }
+        },
+        {
+          "size": 19082,
+          "node": {
+            "name": "Dockerfile",
+            "color": "#384d54"
+          }
+        },
+        {
+          "size": 8083,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        },
+        {
+          "size": 7905,
+          "node": {
+            "name": "Makefile",
+            "color": "#427819"
+          }
+        },
+        {
+          "size": 7465,
+          "node": {
+            "name": "HTML",
+            "color": "#e34c26"
+          }
+        },
+        {
+          "size": 7102,
+          "node": {
+            "name": "CSS",
+            "color": "#663399"
+          }
+        },
+        {
+          "size": 2442,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        }
+      ]
+    },
+    "repositoryTopics": {
+      "nodes": []
+    }
+  },
+  {
+    "name": "kyverno",
+    "description": "Unified Policy as Code",
+    "url": "https://github.com/man-singh-dev/kyverno",
+    "homepageUrl": "https://kyverno.io",
+    "isFork": true,
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "updatedAt": "2026-12-22T08:01:33Z",
+    "createdAt": "2026-12-22T08:01:32Z",
+    "primaryLanguage": {
+      "name": "Go",
+      "color": "#00ADD8"
+    },
+    "languages": {
+      "edges": [
+        {
+          "size": 13390252,
+          "node": {
+            "name": "Go",
+            "color": "#00ADD8"
+          }
+        },
+        {
+          "size": 542195,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        },
+        {
+          "size": 265487,
+          "node": {
+            "name": "Shell",
+            "color": "#89e051"
+          }
+        },
+        {
+          "size": 61734,
+          "node": {
+            "name": "Makefile",
+            "color": "#427819"
+          }
+        },
+        {
+          "size": 44279,
+          "node": {
+            "name": "Mustache",
+            "color": "#724b3b"
+          }
+        },
+        {
+          "size": 1979,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        },
+        {
+          "size": 1682,
+          "node": {
+            "name": "Dockerfile",
+            "color": "#384d54"
+          }
+        },
+        {
+          "size": 1488,
+          "node": {
+            "name": "Go Template",
+            "color": "#00ADD8"
+          }
+        }
+      ]
+    },
+    "repositoryTopics": {
+      "nodes": []
+    }
+  },
+  {
     "name": "Vigil",
     "description": "A high-throughput camera heartbeat and event ingestion service, written in Go.",
     "url": "https://github.com/man-singh-dev/Vigil",
@@ -16,7 +254,7 @@
     "languages": {
       "edges": [
         {
-          "size": 115751,
+          "size": 136622,
           "node": {
             "name": "Go",
             "color": "#00ADD8"
