@@ -26,7 +26,7 @@
         "languages": [
           {
             "name": "Go",
-            "size": 136622
+            "size": 145008
           },
           {
             "name": "PowerShell",
@@ -564,7 +564,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10142,
+        "repoStars": 10149,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -585,7 +585,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10142,
+        "repoStars": 10149,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -607,7 +607,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12627,
+        "repoStars": 12637,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -666,21 +666,16 @@
       }
     ],
     "contributions": {
-      "total": 253,
-      "commits": 195,
+      "total": 259,
+      "commits": 201,
       "pullRequests": 12,
       "reviews": 0,
       "issues": 3,
       "privateContributions": 14,
-      "start": "2025-12-22",
-      "end": "2026-12-22",
+      "start": "2025-12-23",
+      "end": "2026-12-23",
       "weeks": [
         [
-          [
-            "2025-12-22",
-            0,
-            1
-          ],
           [
             "2025-12-23",
             0,
@@ -2607,8 +2602,13 @@
           ],
           [
             "2026-12-22",
-            4,
+            7,
             2
+          ],
+          [
+            "2026-12-23",
+            3,
+            3
           ]
         ]
       ]
@@ -2617,11 +2617,11 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 133605,
+    "ranking": 131275,
     "solved": {
-      "all": 636,
+      "all": 637,
       "easy": 122,
-      "medium": 416,
+      "medium": 417,
       "hard": 98
     },
     "totals": {
@@ -2873,5 +2873,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-22T10:10:44.684Z"
+  "generatedAt": "2026-12-23T09:56:58.637Z"
 }
