@@ -1,5 +1,22 @@
 [
   {
+    "title": "[Bug] DeletingPolicy stops running permanently after 10 failed retries",
+    "url": "https://github.com/kyverno/kyverno/issues/19448",
+    "number": 19448,
+    "state": "OPEN",
+    "createdAt": "2026-12-23T18:38:20Z",
+    "closedAt": null,
+    "repository": {
+      "nameWithOwner": "kyverno/kyverno",
+      "isPrivate": false,
+      "url": "https://github.com/kyverno/kyverno",
+      "owner": {
+        "login": "kyverno",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/68448710?v=4"
+      }
+    }
+  },
+  {
     "title": "[Server] MeshSync update events don't remove stale labels/annotations from the database",
     "url": "https://github.com/meshery/meshery/issues/23408",
     "number": 23408,

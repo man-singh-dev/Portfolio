@@ -26,7 +26,7 @@
         "languages": [
           {
             "name": "Go",
-            "size": 145008
+            "size": 146776
           },
           {
             "name": "PowerShell",
@@ -564,7 +564,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10149,
+        "repoStars": 10162,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -585,7 +585,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10149,
+        "repoStars": 10162,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -607,7 +607,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12637,
+        "repoStars": 12653,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -644,6 +644,13 @@
     ],
     "issues": [
       {
+        "title": "[Bug] DeletingPolicy stops running permanently after 10 failed retries",
+        "url": "https://github.com/kyverno/kyverno/issues/19448",
+        "repo": "kyverno/kyverno",
+        "state": "open",
+        "createdAt": "2026-12-23T18:38:20Z"
+      },
+      {
         "title": "[Server] MeshSync update events don't remove stale labels/annotations from the database",
         "url": "https://github.com/meshery/meshery/issues/23408",
         "repo": "meshery/meshery",
@@ -666,21 +673,16 @@
       }
     ],
     "contributions": {
-      "total": 259,
-      "commits": 201,
+      "total": 261,
+      "commits": 202,
       "pullRequests": 12,
       "reviews": 0,
-      "issues": 3,
+      "issues": 4,
       "privateContributions": 14,
-      "start": "2025-12-23",
-      "end": "2026-12-23",
+      "start": "2025-12-24",
+      "end": "2026-12-24",
       "weeks": [
         [
-          [
-            "2025-12-23",
-            0,
-            2
-          ],
           [
             "2025-12-24",
             0,
@@ -2607,8 +2609,13 @@
           ],
           [
             "2026-12-23",
-            3,
+            4,
             3
+          ],
+          [
+            "2026-12-24",
+            1,
+            4
           ]
         ]
       ]
@@ -2617,10 +2624,10 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 131275,
+    "ranking": 130843,
     "solved": {
-      "all": 637,
-      "easy": 122,
+      "all": 638,
+      "easy": 123,
       "medium": 417,
       "hard": 98
     },
@@ -2873,5 +2880,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-23T09:56:58.637Z"
+  "generatedAt": "2026-12-24T10:19:17.027Z"
 }
