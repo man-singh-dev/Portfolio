@@ -564,7 +564,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10162,
+        "repoStars": 10179,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -585,7 +585,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10162,
+        "repoStars": 10179,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -607,7 +607,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12653,
+        "repoStars": 12668,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -679,15 +679,10 @@
       "reviews": 0,
       "issues": 4,
       "privateContributions": 14,
-      "start": "2025-12-24",
-      "end": "2026-12-24",
+      "start": "2025-12-25",
+      "end": "2026-12-25",
       "weeks": [
         [
-          [
-            "2025-12-24",
-            0,
-            3
-          ],
           [
             "2025-12-25",
             0,
@@ -2616,6 +2611,11 @@
             "2026-12-24",
             1,
             4
+          ],
+          [
+            "2026-12-25",
+            0,
+            5
           ]
         ]
       ]
@@ -2624,12 +2624,12 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 130843,
+    "ranking": 129452,
     "solved": {
-      "all": 638,
+      "all": 640,
       "easy": 123,
-      "medium": 417,
-      "hard": 98
+      "medium": 418,
+      "hard": 99
     },
     "totals": {
       "all": 4152,
@@ -2662,8 +2662,8 @@
     "contest": {
       "rating": 1902,
       "attended": 18,
-      "globalRanking": 40887,
-      "topPercentage": 4.69,
+      "globalRanking": 41039,
+      "topPercentage": 4.7,
       "badge": "Knight"
     },
     "history": [
@@ -2880,5 +2880,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-24T10:19:17.027Z"
+  "generatedAt": "2026-12-25T10:28:51.425Z"
 }
