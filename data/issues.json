@@ -1,11 +1,28 @@
 [
   {
+    "title": "scheduler: webhook rejects AMD pods that fit the core quota (percentage compared with CUs)",
+    "url": "https://github.com/Project-HAMi/HAMi/issues/4000",
+    "number": 4000,
+    "state": "OPEN",
+    "createdAt": "2026-12-26T07:53:57Z",
+    "closedAt": null,
+    "repository": {
+      "nameWithOwner": "Project-HAMi/HAMi",
+      "isPrivate": false,
+      "url": "https://github.com/Project-HAMi/HAMi",
+      "owner": {
+        "login": "Project-HAMi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/157583413?v=4"
+      }
+    }
+  },
+  {
     "title": "[Bug] DeletingPolicy stops running permanently after 10 failed retries",
     "url": "https://github.com/kyverno/kyverno/issues/19448",
     "number": 19448,
-    "state": "OPEN",
+    "state": "CLOSED",
     "createdAt": "2026-12-23T18:38:20Z",
-    "closedAt": null,
+    "closedAt": "2026-12-26T09:26:42Z",
     "repository": {
       "nameWithOwner": "kyverno/kyverno",
       "isPrivate": false,

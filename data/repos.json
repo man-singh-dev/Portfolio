@@ -1,5 +1,176 @@
 [
   {
+    "name": "HAMi",
+    "description": "Heterogeneous GPU Sharing on Kubernetes",
+    "url": "https://github.com/man-singh-dev/HAMi",
+    "homepageUrl": "https://project-hami.io",
+    "isFork": true,
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "updatedAt": "2026-12-26T07:46:08Z",
+    "createdAt": "2026-12-25T13:32:53Z",
+    "primaryLanguage": {
+      "name": "Go",
+      "color": "#00ADD8"
+    },
+    "languages": {
+      "edges": [
+        {
+          "size": 6621032,
+          "node": {
+            "name": "Go",
+            "color": "#00ADD8"
+          }
+        },
+        {
+          "size": 175645,
+          "node": {
+            "name": "Shell",
+            "color": "#89e051"
+          }
+        },
+        {
+          "size": 28630,
+          "node": {
+            "name": "Go Template",
+            "color": "#00ADD8"
+          }
+        },
+        {
+          "size": 9796,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        },
+        {
+          "size": 7991,
+          "node": {
+            "name": "Makefile",
+            "color": "#427819"
+          }
+        },
+        {
+          "size": 5008,
+          "node": {
+            "name": "Dockerfile",
+            "color": "#384d54"
+          }
+        }
+      ]
+    },
+    "repositoryTopics": {
+      "nodes": []
+    }
+  },
+  {
+    "name": "ianvs",
+    "description": "Distributed Synergy AI Benchmarking",
+    "url": "https://github.com/man-singh-dev/ianvs",
+    "homepageUrl": "https://ianvs.readthedocs.io",
+    "isFork": true,
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "updatedAt": "2026-12-25T13:47:35Z",
+    "createdAt": "2026-12-25T13:47:34Z",
+    "primaryLanguage": {
+      "name": "Python",
+      "color": "#3572A5"
+    },
+    "languages": {
+      "edges": [
+        {
+          "size": 398334,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        },
+        {
+          "size": 1675,
+          "node": {
+            "name": "Dockerfile",
+            "color": "#384d54"
+          }
+        }
+      ]
+    },
+    "repositoryTopics": {
+      "nodes": []
+    }
+  },
+  {
+    "name": "kthena",
+    "description": "Lightweight, Modular, Kubernetes-native AI serving platform for scalable model serving.",
+    "url": "https://github.com/man-singh-dev/kthena",
+    "homepageUrl": "https://kthena.volcano.sh",
+    "isFork": true,
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "updatedAt": "2026-12-25T13:34:09Z",
+    "createdAt": "2026-12-25T13:34:08Z",
+    "primaryLanguage": {
+      "name": "Go",
+      "color": "#00ADD8"
+    },
+    "languages": {
+      "edges": [
+        {
+          "size": 6807215,
+          "node": {
+            "name": "Go",
+            "color": "#00ADD8"
+          }
+        },
+        {
+          "size": 266626,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        },
+        {
+          "size": 25639,
+          "node": {
+            "name": "Shell",
+            "color": "#89e051"
+          }
+        },
+        {
+          "size": 11979,
+          "node": {
+            "name": "Makefile",
+            "color": "#427819"
+          }
+        },
+        {
+          "size": 6454,
+          "node": {
+            "name": "Lua",
+            "color": "#000080"
+          }
+        },
+        {
+          "size": 4393,
+          "node": {
+            "name": "Go Template",
+            "color": "#00ADD8"
+          }
+        },
+        {
+          "size": 3370,
+          "node": {
+            "name": "Dockerfile",
+            "color": "#384d54"
+          }
+        }
+      ]
+    },
+    "repositoryTopics": {
+      "nodes": []
+    }
+  },
+  {
     "name": "kunji",
     "description": "A secrets manager built with Spring Boot and PostgreSQL. Gives apps the right key, for a limited time, and records every use. AES-256-GCM encryption, deny-by-default access rules and a tamper-evident audit log.  Topics: secrets-manager spring-boot java postgresql security encryption aes-gcm access-control audit-log backend",
     "url": "https://github.com/man-singh-dev/kunji",

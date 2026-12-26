@@ -564,7 +564,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10179,
+        "repoStars": 10185,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -585,7 +585,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10179,
+        "repoStars": 10185,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -607,7 +607,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12668,
+        "repoStars": 12692,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -640,14 +640,42 @@
         "additions": 3776,
         "deletions": 1213,
         "labels": []
+      },
+      {
+        "title": "fix(scheduler): skip AMD pod core request quota check",
+        "url": "https://github.com/Project-HAMi/HAMi/pull/4001",
+        "number": 4001,
+        "repo": "Project-HAMi/HAMi",
+        "repoUrl": "https://github.com/Project-HAMi/HAMi",
+        "repoStars": 5583,
+        "owner": "Project-HAMi",
+        "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
+        "own": false,
+        "status": "open",
+        "draft": false,
+        "createdAt": "2026-12-26T08:27:04Z",
+        "mergedAt": null,
+        "closedAt": null,
+        "additions": 91,
+        "deletions": 0,
+        "labels": [
+          "kind/bug"
+        ]
       }
     ],
     "issues": [
       {
+        "title": "scheduler: webhook rejects AMD pods that fit the core quota (percentage compared with CUs)",
+        "url": "https://github.com/Project-HAMi/HAMi/issues/4000",
+        "repo": "Project-HAMi/HAMi",
+        "state": "open",
+        "createdAt": "2026-12-26T07:53:57Z"
+      },
+      {
         "title": "[Bug] DeletingPolicy stops running permanently after 10 failed retries",
         "url": "https://github.com/kyverno/kyverno/issues/19448",
         "repo": "kyverno/kyverno",
-        "state": "open",
+        "state": "closed",
         "createdAt": "2026-12-23T18:38:20Z"
       },
       {
@@ -673,21 +701,16 @@
       }
     ],
     "contributions": {
-      "total": 261,
-      "commits": 202,
-      "pullRequests": 12,
+      "total": 267,
+      "commits": 203,
+      "pullRequests": 13,
       "reviews": 0,
-      "issues": 4,
+      "issues": 5,
       "privateContributions": 14,
-      "start": "2025-12-25",
-      "end": "2026-12-25",
+      "start": "2025-12-26",
+      "end": "2026-12-26",
       "weeks": [
         [
-          [
-            "2025-12-25",
-            0,
-            4
-          ],
           [
             "2025-12-26",
             0,
@@ -2614,8 +2637,13 @@
           ],
           [
             "2026-12-25",
-            0,
+            3,
             5
+          ],
+          [
+            "2026-12-26",
+            3,
+            6
           ]
         ]
       ]
@@ -2880,5 +2908,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-25T10:28:51.425Z"
+  "generatedAt": "2026-12-26T09:55:37.819Z"
 }
