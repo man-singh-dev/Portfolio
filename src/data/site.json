@@ -108,7 +108,7 @@
         "languages": [
           {
             "name": "TypeScript",
-            "size": 1342662
+            "size": 1349152
           },
           {
             "name": "JavaScript",
@@ -564,7 +564,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10185,
+        "repoStars": 10193,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -585,7 +585,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10185,
+        "repoStars": 10193,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -607,7 +607,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12692,
+        "repoStars": 12706,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -642,33 +642,65 @@
         "labels": []
       },
       {
-        "title": "fix(scheduler): skip AMD pod core request quota check",
+        "title": "fix(scheduler): check the AMD core quota in compute units",
         "url": "https://github.com/Project-HAMi/HAMi/pull/4001",
         "number": 4001,
         "repo": "Project-HAMi/HAMi",
         "repoUrl": "https://github.com/Project-HAMi/HAMi",
-        "repoStars": 5583,
+        "repoStars": 5627,
         "owner": "Project-HAMi",
         "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
         "own": false,
-        "status": "open",
+        "status": "merged",
         "draft": false,
         "createdAt": "2026-12-26T08:27:04Z",
-        "mergedAt": null,
-        "closedAt": null,
-        "additions": 91,
-        "deletions": 0,
+        "mergedAt": "2026-12-26T11:22:00Z",
+        "closedAt": "2026-12-26T11:22:00Z",
+        "additions": 200,
+        "deletions": 53,
         "labels": [
-          "kind/bug"
+          "kind/bug",
+          "lgtm",
+          "approved"
+        ]
+      },
+      {
+        "title": "fix(quota): skip core limit check for pods requesting zero cores",
+        "url": "https://github.com/Project-HAMi/HAMi/pull/4024",
+        "number": 4024,
+        "repo": "Project-HAMi/HAMi",
+        "repoUrl": "https://github.com/Project-HAMi/HAMi",
+        "repoStars": 5627,
+        "owner": "Project-HAMi",
+        "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
+        "own": false,
+        "status": "merged",
+        "draft": false,
+        "createdAt": "2026-12-26T18:12:33Z",
+        "mergedAt": "2026-12-26T19:03:46Z",
+        "closedAt": "2026-12-26T19:03:46Z",
+        "additions": 77,
+        "deletions": 3,
+        "labels": [
+          "kind/bug",
+          "lgtm",
+          "approved"
         ]
       }
     ],
     "issues": [
       {
+        "title": "Scheduler: Pod rejected with 0 GPU cores requested when core quota is already exceeded",
+        "url": "https://github.com/Project-HAMi/HAMi/issues/4020",
+        "repo": "Project-HAMi/HAMi",
+        "state": "closed",
+        "createdAt": "2026-12-26T15:39:58Z"
+      },
+      {
         "title": "scheduler: webhook rejects AMD pods that fit the core quota (percentage compared with CUs)",
         "url": "https://github.com/Project-HAMi/HAMi/issues/4000",
         "repo": "Project-HAMi/HAMi",
-        "state": "open",
+        "state": "closed",
         "createdAt": "2026-12-26T07:53:57Z"
       },
       {
@@ -701,27 +733,15 @@
       }
     ],
     "contributions": {
-      "total": 267,
-      "commits": 203,
-      "pullRequests": 13,
+      "total": 272,
+      "commits": 205,
+      "pullRequests": 14,
       "reviews": 0,
-      "issues": 5,
+      "issues": 6,
       "privateContributions": 14,
-      "start": "2025-12-26",
-      "end": "2026-12-26",
+      "start": "2025-12-28",
+      "end": "2026-12-27",
       "weeks": [
-        [
-          [
-            "2025-12-26",
-            0,
-            5
-          ],
-          [
-            "2025-12-27",
-            0,
-            6
-          ]
-        ],
         [
           [
             "2025-12-28",
@@ -2642,8 +2662,15 @@
           ],
           [
             "2026-12-26",
-            3,
+            6,
             6
+          ]
+        ],
+        [
+          [
+            "2026-12-27",
+            2,
+            0
           ]
         ]
       ]
@@ -2652,18 +2679,18 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 129452,
+    "ranking": 129525,
     "solved": {
-      "all": 640,
+      "all": 641,
       "easy": 123,
-      "medium": 418,
+      "medium": 419,
       "hard": 99
     },
     "totals": {
-      "all": 4152,
-      "easy": 982,
-      "medium": 2166,
-      "hard": 1004
+      "all": 4156,
+      "easy": 983,
+      "medium": 2168,
+      "hard": 1005
     },
     "badges": [
       {
@@ -2908,5 +2935,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-26T09:55:37.819Z"
+  "generatedAt": "2026-12-27T10:14:51.240Z"
 }
