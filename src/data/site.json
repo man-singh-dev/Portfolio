@@ -564,7 +564,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10193,
+        "repoStars": 10197,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -585,7 +585,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10193,
+        "repoStars": 10197,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -607,7 +607,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12706,
+        "repoStars": 12720,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -647,7 +647,7 @@
         "number": 4001,
         "repo": "Project-HAMi/HAMi",
         "repoUrl": "https://github.com/Project-HAMi/HAMi",
-        "repoStars": 5627,
+        "repoStars": 5700,
         "owner": "Project-HAMi",
         "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
         "own": false,
@@ -670,7 +670,7 @@
         "number": 4024,
         "repo": "Project-HAMi/HAMi",
         "repoUrl": "https://github.com/Project-HAMi/HAMi",
-        "repoStars": 5627,
+        "repoStars": 5700,
         "owner": "Project-HAMi",
         "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
         "own": false,
@@ -686,9 +686,39 @@
           "lgtm",
           "approved"
         ]
+      },
+      {
+        "title": "fix(scheduler): count NVIDIA core quota by GPU mode at admission",
+        "url": "https://github.com/Project-HAMi/HAMi/pull/4065",
+        "number": 4065,
+        "repo": "Project-HAMi/HAMi",
+        "repoUrl": "https://github.com/Project-HAMi/HAMi",
+        "repoStars": 5700,
+        "owner": "Project-HAMi",
+        "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
+        "own": false,
+        "status": "merged",
+        "draft": false,
+        "createdAt": "2026-12-27T15:18:18Z",
+        "mergedAt": "2026-12-27T16:17:23Z",
+        "closedAt": "2026-12-27T16:17:23Z",
+        "additions": 263,
+        "deletions": 0,
+        "labels": [
+          "kind/bug",
+          "lgtm",
+          "approved"
+        ]
       }
     ],
     "issues": [
+      {
+        "title": "[BUG]: Webhook denies NVIDIA cgroup and MIG pods over gpucores that Fit never charges",
+        "url": "https://github.com/Project-HAMi/HAMi/issues/4062",
+        "repo": "Project-HAMi/HAMi",
+        "state": "closed",
+        "createdAt": "2026-12-27T14:28:38Z"
+      },
       {
         "title": "Scheduler: Pod rejected with 0 GPU cores requested when core quota is already exceeded",
         "url": "https://github.com/Project-HAMi/HAMi/issues/4020",
@@ -733,14 +763,14 @@
       }
     ],
     "contributions": {
-      "total": 272,
-      "commits": 205,
-      "pullRequests": 14,
+      "total": 275,
+      "commits": 206,
+      "pullRequests": 15,
       "reviews": 0,
-      "issues": 6,
+      "issues": 7,
       "privateContributions": 14,
       "start": "2025-12-28",
-      "end": "2026-12-27",
+      "end": "2026-12-28",
       "weeks": [
         [
           [
@@ -2669,8 +2699,13 @@
         [
           [
             "2026-12-27",
-            2,
+            5,
             0
+          ],
+          [
+            "2026-12-28",
+            0,
+            1
           ]
         ]
       ]
@@ -2679,11 +2714,11 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 129525,
+    "ranking": 128724,
     "solved": {
-      "all": 641,
+      "all": 642,
       "easy": 123,
-      "medium": 419,
+      "medium": 420,
       "hard": 99
     },
     "totals": {
@@ -2935,5 +2970,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-27T10:14:51.240Z"
+  "generatedAt": "2026-12-28T11:26:57.820Z"
 }
