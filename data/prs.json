@@ -1,5 +1,44 @@
 [
   {
+    "title": "feat(scheduler): warn about ResourceQuota limits that are not enforced",
+    "url": "https://github.com/Project-HAMi/HAMi/pull/4113",
+    "number": 4113,
+    "state": "MERGED",
+    "createdAt": "2026-12-28T14:22:43Z",
+    "closedAt": "2026-12-28T15:44:07Z",
+    "mergedAt": "2026-12-28T15:44:07Z",
+    "additions": 163,
+    "deletions": 0,
+    "changedFiles": 5,
+    "isDraft": false,
+    "labels": {
+      "nodes": [
+        {
+          "name": "kind/feature"
+        },
+        {
+          "name": "lgtm"
+        },
+        {
+          "name": "approved"
+        },
+        {
+          "name": "enhancement"
+        }
+      ]
+    },
+    "repository": {
+      "nameWithOwner": "Project-HAMi/HAMi",
+      "isPrivate": false,
+      "stargazerCount": 5713,
+      "url": "https://github.com/Project-HAMi/HAMi",
+      "owner": {
+        "login": "Project-HAMi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/157583413?v=4"
+      }
+    }
+  },
+  {
     "title": "fix(scheduler): count NVIDIA core quota by GPU mode at admission",
     "url": "https://github.com/Project-HAMi/HAMi/pull/4065",
     "number": 4065,
@@ -27,7 +66,7 @@
     "repository": {
       "nameWithOwner": "Project-HAMi/HAMi",
       "isPrivate": false,
-      "stargazerCount": 5700,
+      "stargazerCount": 5713,
       "url": "https://github.com/Project-HAMi/HAMi",
       "owner": {
         "login": "Project-HAMi",
@@ -63,7 +102,7 @@
     "repository": {
       "nameWithOwner": "Project-HAMi/HAMi",
       "isPrivate": false,
-      "stargazerCount": 5700,
+      "stargazerCount": 5713,
       "url": "https://github.com/Project-HAMi/HAMi",
       "owner": {
         "login": "Project-HAMi",
@@ -99,7 +138,7 @@
     "repository": {
       "nameWithOwner": "Project-HAMi/HAMi",
       "isPrivate": false,
-      "stargazerCount": 5700,
+      "stargazerCount": 5713,
       "url": "https://github.com/Project-HAMi/HAMi",
       "owner": {
         "login": "Project-HAMi",
@@ -141,8 +180,8 @@
     "createdAt": "2026-11-13T09:18:43Z",
     "closedAt": null,
     "mergedAt": null,
-    "additions": 1004,
-    "deletions": 88,
+    "additions": 1097,
+    "deletions": 89,
     "changedFiles": 6,
     "isDraft": false,
     "labels": {
@@ -155,7 +194,7 @@
     "repository": {
       "nameWithOwner": "meshery/meshery",
       "isPrivate": false,
-      "stargazerCount": 12720,
+      "stargazerCount": 12755,
       "url": "https://github.com/meshery/meshery",
       "owner": {
         "login": "meshery",
@@ -188,7 +227,7 @@
     "repository": {
       "nameWithOwner": "usekaneo/kaneo",
       "isPrivate": false,
-      "stargazerCount": 10197,
+      "stargazerCount": 10200,
       "url": "https://github.com/usekaneo/kaneo",
       "owner": {
         "login": "usekaneo",
@@ -218,7 +257,7 @@
     "repository": {
       "nameWithOwner": "usekaneo/kaneo",
       "isPrivate": false,
-      "stargazerCount": 10197,
+      "stargazerCount": 10200,
       "url": "https://github.com/usekaneo/kaneo",
       "owner": {
         "login": "usekaneo",

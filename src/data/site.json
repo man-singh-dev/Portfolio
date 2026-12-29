@@ -564,7 +564,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10197,
+        "repoStars": 10200,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -585,7 +585,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10197,
+        "repoStars": 10200,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -607,7 +607,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12720,
+        "repoStars": 12755,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -616,8 +616,8 @@
         "createdAt": "2026-11-13T09:18:43Z",
         "mergedAt": null,
         "closedAt": null,
-        "additions": 1004,
-        "deletions": 88,
+        "additions": 1097,
+        "deletions": 89,
         "labels": [
           "component/ui"
         ]
@@ -647,7 +647,7 @@
         "number": 4001,
         "repo": "Project-HAMi/HAMi",
         "repoUrl": "https://github.com/Project-HAMi/HAMi",
-        "repoStars": 5700,
+        "repoStars": 5713,
         "owner": "Project-HAMi",
         "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
         "own": false,
@@ -670,7 +670,7 @@
         "number": 4024,
         "repo": "Project-HAMi/HAMi",
         "repoUrl": "https://github.com/Project-HAMi/HAMi",
-        "repoStars": 5700,
+        "repoStars": 5713,
         "owner": "Project-HAMi",
         "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
         "own": false,
@@ -693,7 +693,7 @@
         "number": 4065,
         "repo": "Project-HAMi/HAMi",
         "repoUrl": "https://github.com/Project-HAMi/HAMi",
-        "repoStars": 5700,
+        "repoStars": 5713,
         "owner": "Project-HAMi",
         "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
         "own": false,
@@ -709,9 +709,40 @@
           "lgtm",
           "approved"
         ]
+      },
+      {
+        "title": "feat(scheduler): warn about ResourceQuota limits that are not enforced",
+        "url": "https://github.com/Project-HAMi/HAMi/pull/4113",
+        "number": 4113,
+        "repo": "Project-HAMi/HAMi",
+        "repoUrl": "https://github.com/Project-HAMi/HAMi",
+        "repoStars": 5713,
+        "owner": "Project-HAMi",
+        "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
+        "own": false,
+        "status": "merged",
+        "draft": false,
+        "createdAt": "2026-12-28T14:22:43Z",
+        "mergedAt": "2026-12-28T15:44:07Z",
+        "closedAt": "2026-12-28T15:44:07Z",
+        "additions": 163,
+        "deletions": 0,
+        "labels": [
+          "kind/feature",
+          "lgtm",
+          "approved",
+          "enhancement"
+        ]
       }
     ],
     "issues": [
+      {
+        "title": "scheduler: warn when a ResourceQuota has a GPU limit that is never enforced",
+        "url": "https://github.com/Project-HAMi/HAMi/issues/4107",
+        "repo": "Project-HAMi/HAMi",
+        "state": "closed",
+        "createdAt": "2026-12-28T12:44:40Z"
+      },
       {
         "title": "[BUG]: Webhook denies NVIDIA cgroup and MIG pods over gpucores that Fit never charges",
         "url": "https://github.com/Project-HAMi/HAMi/issues/4062",
@@ -763,21 +794,16 @@
       }
     ],
     "contributions": {
-      "total": 275,
-      "commits": 206,
-      "pullRequests": 15,
+      "total": 278,
+      "commits": 207,
+      "pullRequests": 16,
       "reviews": 0,
-      "issues": 7,
+      "issues": 8,
       "privateContributions": 14,
-      "start": "2025-12-28",
-      "end": "2026-12-28",
+      "start": "2025-12-29",
+      "end": "2026-12-29",
       "weeks": [
         [
-          [
-            "2025-12-28",
-            0,
-            0
-          ],
           [
             "2025-12-29",
             0,
@@ -2704,8 +2730,13 @@
           ],
           [
             "2026-12-28",
-            0,
+            3,
             1
+          ],
+          [
+            "2026-12-29",
+            0,
+            2
           ]
         ]
       ]
@@ -2714,12 +2745,12 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 128724,
+    "ranking": 127290,
     "solved": {
-      "all": 642,
+      "all": 645,
       "easy": 123,
-      "medium": 420,
-      "hard": 99
+      "medium": 422,
+      "hard": 100
     },
     "totals": {
       "all": 4156,
@@ -2970,5 +3001,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-28T11:26:57.820Z"
+  "generatedAt": "2026-12-29T10:55:58.113Z"
 }
