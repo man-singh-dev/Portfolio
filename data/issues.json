@@ -1,5 +1,22 @@
 [
   {
+    "title": "(fix)NVIDIA pods with gpumem: 0 get the whole GPU but are booked with 0 cores",
+    "url": "https://github.com/Project-HAMi/HAMi/issues/4129",
+    "number": 4129,
+    "state": "CLOSED",
+    "createdAt": "2026-12-29T14:46:13Z",
+    "closedAt": "2026-12-29T15:11:14Z",
+    "repository": {
+      "nameWithOwner": "Project-HAMi/HAMi",
+      "isPrivate": false,
+      "url": "https://github.com/Project-HAMi/HAMi",
+      "owner": {
+        "login": "Project-HAMi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/157583413?v=4"
+      }
+    }
+  },
+  {
     "title": "scheduler: warn when a ResourceQuota has a GPU limit that is never enforced",
     "url": "https://github.com/Project-HAMi/HAMi/issues/4107",
     "number": 4107,
