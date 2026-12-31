@@ -26,7 +26,7 @@
         "languages": [
           {
             "name": "Go",
-            "size": 146776
+            "size": 160531
           },
           {
             "name": "PowerShell",
@@ -564,7 +564,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10204,
+        "repoStars": 10211,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -585,7 +585,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10204,
+        "repoStars": 10211,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -607,7 +607,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12788,
+        "repoStars": 12814,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -647,7 +647,7 @@
         "number": 4001,
         "repo": "Project-HAMi/HAMi",
         "repoUrl": "https://github.com/Project-HAMi/HAMi",
-        "repoStars": 5714,
+        "repoStars": 5717,
         "owner": "Project-HAMi",
         "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
         "own": false,
@@ -670,7 +670,7 @@
         "number": 4024,
         "repo": "Project-HAMi/HAMi",
         "repoUrl": "https://github.com/Project-HAMi/HAMi",
-        "repoStars": 5714,
+        "repoStars": 5717,
         "owner": "Project-HAMi",
         "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
         "own": false,
@@ -693,7 +693,7 @@
         "number": 4065,
         "repo": "Project-HAMi/HAMi",
         "repoUrl": "https://github.com/Project-HAMi/HAMi",
-        "repoStars": 5714,
+        "repoStars": 5717,
         "owner": "Project-HAMi",
         "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
         "own": false,
@@ -716,7 +716,7 @@
         "number": 4113,
         "repo": "Project-HAMi/HAMi",
         "repoUrl": "https://github.com/Project-HAMi/HAMi",
-        "repoStars": 5714,
+        "repoStars": 5717,
         "owner": "Project-HAMi",
         "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
         "own": false,
@@ -740,7 +740,7 @@
         "number": 4131,
         "repo": "Project-HAMi/HAMi",
         "repoUrl": "https://github.com/Project-HAMi/HAMi",
-        "repoStars": 5714,
+        "repoStars": 5717,
         "owner": "Project-HAMi",
         "avatar": "https://avatars.githubusercontent.com/u/157583413?v=4",
         "own": false,
@@ -824,21 +824,16 @@
       }
     ],
     "contributions": {
-      "total": 281,
-      "commits": 208,
+      "total": 284,
+      "commits": 211,
       "pullRequests": 17,
       "reviews": 0,
       "issues": 9,
       "privateContributions": 14,
-      "start": "2025-12-30",
-      "end": "2026-12-30",
+      "start": "2025-12-31",
+      "end": "2026-12-31",
       "weeks": [
         [
-          [
-            "2025-12-30",
-            0,
-            2
-          ],
           [
             "2025-12-31",
             0,
@@ -2765,8 +2760,13 @@
           ],
           [
             "2026-12-30",
-            0,
+            2,
             3
+          ],
+          [
+            "2026-12-31",
+            1,
+            4
           ]
         ]
       ]
@@ -2775,11 +2775,11 @@
   "leetcode": {
     "username": "Mansingh876",
     "url": "https://leetcode.com/u/Mansingh876/",
-    "ranking": 127393,
+    "ranking": 126489,
     "solved": {
-      "all": 645,
-      "easy": 123,
-      "medium": 422,
+      "all": 647,
+      "easy": 124,
+      "medium": 423,
       "hard": 100
     },
     "totals": {
@@ -3031,5 +3031,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-30T10:43:09.284Z"
+  "generatedAt": "2026-12-31T10:51:28.856Z"
 }
