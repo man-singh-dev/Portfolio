@@ -3,6 +3,45 @@
     "login": "man-singh-dev",
     "repos": [
       {
+        "name": "Gawah",
+        "description": "",
+        "url": "https://github.com/man-singh-dev/Gawah",
+        "homepage": "",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "languages": [
+          {
+            "name": "Python",
+            "size": 199688
+          },
+          {
+            "name": "JavaScript",
+            "size": 28382
+          },
+          {
+            "name": "PLpgSQL",
+            "size": 16051
+          },
+          {
+            "name": "CSS",
+            "size": 8899
+          },
+          {
+            "name": "HTML",
+            "size": 6443
+          },
+          {
+            "name": "Dockerfile",
+            "size": 684
+          }
+        ],
+        "stars": 0,
+        "forks": 0,
+        "topics": [],
+        "updatedAt": "2027-01-01T17:01:33Z",
+        "createdAt": "2027-01-01T16:49:52Z"
+      },
+      {
         "name": "kunji",
         "description": "A secrets manager built with Spring Boot and PostgreSQL. Gives apps the right key, for a limited time, and records every use. AES-256-GCM encryption, deny-by-default access rules and a tamper-evident audit log.  Topics: secrets-manager spring-boot java postgresql security encryption aes-gcm access-control audit-log backend",
         "url": "https://github.com/man-singh-dev/kunji",
@@ -564,7 +603,7 @@
         "number": 2157,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10215,
+        "repoStars": 10213,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -585,7 +624,7 @@
         "number": 2165,
         "repo": "usekaneo/kaneo",
         "repoUrl": "https://github.com/usekaneo/kaneo",
-        "repoStars": 10215,
+        "repoStars": 10213,
         "owner": "usekaneo",
         "avatar": "https://avatars.githubusercontent.com/u/192649426?v=4",
         "own": false,
@@ -607,7 +646,7 @@
         "number": 23431,
         "repo": "meshery/meshery",
         "repoUrl": "https://github.com/meshery/meshery",
-        "repoStars": 12835,
+        "repoStars": 12852,
         "owner": "meshery",
         "avatar": "https://avatars.githubusercontent.com/u/52376019?v=4",
         "own": false,
@@ -824,21 +863,16 @@
       }
     ],
     "contributions": {
-      "total": 284,
-      "commits": 211,
+      "total": 339,
+      "commits": 265,
       "pullRequests": 17,
       "reviews": 0,
       "issues": 9,
       "privateContributions": 14,
-      "start": "2026-01-01",
-      "end": "2027-01-01",
+      "start": "2026-01-02",
+      "end": "2027-01-02",
       "weeks": [
         [
-          [
-            "2026-01-01",
-            0,
-            4
-          ],
           [
             "2026-01-02",
             0,
@@ -2765,8 +2799,13 @@
           ],
           [
             "2027-01-01",
-            0,
+            10,
             5
+          ],
+          [
+            "2027-01-02",
+            45,
+            6
           ]
         ]
       ]
@@ -2777,9 +2816,9 @@
     "url": "https://leetcode.com/u/Mansingh876/",
     "ranking": 126047,
     "solved": {
-      "all": 648,
+      "all": 650,
       "easy": 125,
-      "medium": 423,
+      "medium": 425,
       "hard": 100
     },
     "totals": {
@@ -2813,7 +2852,7 @@
     "contest": {
       "rating": 1902,
       "attended": 18,
-      "globalRanking": 41039,
+      "globalRanking": 41128,
       "topPercentage": 4.7,
       "badge": "Knight"
     },
@@ -3031,5 +3070,5 @@
       }
     ]
   },
-  "generatedAt": "2027-01-01T11:01:25.458Z"
+  "generatedAt": "2027-01-02T10:20:14.706Z"
 }

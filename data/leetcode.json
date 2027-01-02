@@ -9,7 +9,7 @@
         "acSubmissionNum": [
           {
             "difficulty": "All",
-            "count": 648
+            "count": 650
           },
           {
             "difficulty": "Easy",
@@ -17,7 +17,7 @@
           },
           {
             "difficulty": "Medium",
-            "count": 423
+            "count": 425
           },
           {
             "difficulty": "Hard",
@@ -79,9 +79,9 @@
     "userContestRanking": {
       "attendedContestsCount": 18,
       "rating": 1902.175,
-      "globalRanking": 41039,
+      "globalRanking": 41128,
       "topPercentage": 4.7,
-      "totalParticipants": 897632,
+      "totalParticipants": 899091,
       "badge": {
         "name": "Knight"
       }
